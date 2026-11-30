@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 32 | 5 | 3 | 5 | 35 |
-| last60d | 2026-09-30 | 8 | 104 | 7 | 11 | 8 | 110 |
-| 90d | 2026-08-31 | 9 | 176 | 7 | 16 | 8 | 170 |
-| last180d | 2026-06-02 | 17 | 257 | 9 | 22 | 12 | 246 |
-| 360d | 2025-12-04 | 28 | 365 | 9 | 44 | 14 | 356 |
-| last720d | 2024-12-09 | 63 | 710 | 12 | 101 | 36 | 664 |
+| 30d | 2026-10-31 | 0 | 32 | 5 | 3 | 5 | 0 |
+| last60d | 2026-10-01 | 7 | 92 | 7 | 11 | 7 | 0 |
+| 90d | 2026-09-01 | 9 | 173 | 7 | 16 | 8 | 0 |
+| last180d | 2026-06-03 | 17 | 257 | 9 | 22 | 12 | 0 |
+| 360d | 2025-12-05 | 28 | 364 | 9 | 44 | 14 | 0 |
+| last720d | 2024-12-10 | 63 | 706 | 12 | 100 | 36 | 662 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:37:41Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:40:20Z._
