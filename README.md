@@ -14,19 +14,19 @@ x install wasm-tools
 
 ## Code insight
 
-Total: **2,055,187** lines of code across **2660** files in the top 5 languages.
+Total: **2,055,222** lines of code across **2662** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,824,363 | 0 | 0 | 785 |
-| Rust | 160,045 | 7,822 | 17,404 | 437 |
-| WebAssembly | 68,652 | 4,874 | 5,320 | 1407 |
+| Rust | 160,064 | 7,822 | 17,407 | 437 |
+| WebAssembly | 68,668 | 4,880 | 5,322 | 1409 |
 | Toml | 989 | 115 | 173 | 29 |
 | CHeader | 313 | 204 | 56 | 2 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.1 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.263.0` (2026-10-30)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-11-30
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,822 · **Forks**: 366 · **Open issues**: 493 · **Contributors**: 205
+- **Stars**: 1,823 · **Forks**: 366 · **Open issues**: 493 · **Contributors**: 206
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 2197 · **Open PRs**: 20 · **Closed issues**: 381 · **Open issues**: 112 · **Commits**: 3487
+- **Releases**: 129 · **Merged PRs**: 2199 · **Open PRs**: 18 · **Closed issues**: 382 · **Open issues**: 111 · **Commits**: 3490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 32 | 5 | 3 | 5 | 0 |
-| last60d | 2026-10-01 | 7 | 92 | 7 | 11 | 7 | 0 |
-| 90d | 2026-09-01 | 9 | 173 | 7 | 16 | 8 | 0 |
-| last180d | 2026-06-03 | 17 | 257 | 9 | 22 | 12 | 0 |
-| 360d | 2025-12-05 | 28 | 364 | 9 | 44 | 14 | 0 |
-| last720d | 2024-12-10 | 63 | 706 | 12 | 100 | 36 | 662 |
+| 30d | 2026-11-01 | 0 | 34 | 3 | 3 | 5 | 30 |
+| last60d | 2026-10-02 | 7 | 78 | 5 | 12 | 6 | 71 |
+| 90d | 2026-09-02 | 9 | 173 | 5 | 17 | 7 | 165 |
+| last180d | 2026-06-04 | 17 | 259 | 7 | 23 | 11 | 249 |
+| 360d | 2025-12-06 | 28 | 366 | 7 | 45 | 13 | 357 |
+| last720d | 2024-12-11 | 63 | 707 | 10 | 101 | 35 | 661 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:40:20Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:00:55Z._
