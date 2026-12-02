@@ -41,8 +41,8 @@ x install wasm-tools
 
 ## 发布
 
-- **最新版本**: `v1.263.0` (2026-10-30)
-- **最近提交**: 2026-11-30
+- **最新版本**: `v1.264.0` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 10 个
 
 ## 流行度
@@ -51,33 +51,33 @@ x install wasm-tools
 
 ## 累计统计
 
-- **发布数**: 129 · **已合并 PR**: 2199 · **开放 PR**: 18 · **已关闭 issue**: 382 · **开放 issue**: 111 · **提交数**: 3490
+- **发布数**: 130 · **已合并 PR**: 2200 · **开放 PR**: 18 · **已关闭 issue**: 382 · **开放 issue**: 111 · **提交数**: 3491
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 34 | 3 | 3 | 5 | 30 |
-| last60d | 2026-10-02 | 7 | 78 | 5 | 12 | 6 | 71 |
-| 90d | 2026-09-02 | 9 | 173 | 5 | 17 | 7 | 165 |
-| last180d | 2026-06-04 | 17 | 259 | 7 | 23 | 11 | 249 |
-| 360d | 2025-12-06 | 28 | 366 | 7 | 45 | 13 | 357 |
-| last720d | 2024-12-11 | 63 | 707 | 10 | 101 | 35 | 661 |
+| 30d | 2026-11-02 | 1 | 34 | 3 | 3 | 5 | 0 |
+| last60d | 2026-10-03 | 3 | 79 | 5 | 12 | 6 | 0 |
+| 90d | 2026-09-03 | 10 | 174 | 5 | 17 | 7 | 0 |
+| last180d | 2026-06-05 | 18 | 260 | 7 | 23 | 11 | 0 |
+| 360d | 2025-12-07 | 29 | 367 | 7 | 45 | 13 | 0 |
+| last720d | 2024-12-12 | 64 | 708 | 10 | 101 | 35 | 661 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [wasm-tools-1.263.0-aarch64-linux.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-aarch64-linux.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [wasm-tools-1.263.0-aarch64-macos.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-aarch64-macos.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
-| [wasm-tools-1.263.0-aarch64-musl.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-aarch64-musl.tar.gz) | 5.8 MiB | `native/linux/arm64/musl` |
-| [wasm-tools-1.263.0-aarch64-windows.zip](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-aarch64-windows.zip) | 4.2 MiB | `native/win/arm64` |
-| [wasm-tools-1.263.0-riscv64-linux.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-riscv64-linux.tar.gz) | 6.1 MiB | `native/linux/riscv64` |
-| [wasm-tools-1.263.0-wasm32-wasip1.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-wasm32-wasip1.tar.gz) | 3.6 MiB | `native/unknown` |
-| [wasm-tools-1.263.0-x86_64-linux.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-x86_64-linux.tar.gz) | 5.7 MiB | `native/linux/x64` |
-| [wasm-tools-1.263.0-x86_64-macos.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-x86_64-macos.tar.gz) | 5.4 MiB | `native/darwin/x64` |
-| [wasm-tools-1.263.0-x86_64-musl.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-x86_64-musl.tar.gz) | 6.1 MiB | `native/linux/x64/musl` |
-| [wasm-tools-1.263.0-x86_64-windows.zip](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.263.0/wasm-tools-1.263.0-x86_64-windows.zip) | 4.5 MiB | `native/win/x64` |
+| [wasm-tools-1.264.0-aarch64-linux.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-linux.tar.gz) | 5.9 MiB | `native/linux/arm64` |
+| [wasm-tools-1.264.0-aarch64-macos.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-macos.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
+| [wasm-tools-1.264.0-aarch64-musl.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-musl.tar.gz) | 5.9 MiB | `native/linux/arm64/musl` |
+| [wasm-tools-1.264.0-aarch64-windows.zip](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-windows.zip) | 4.3 MiB | `native/win/arm64` |
+| [wasm-tools-1.264.0-riscv64-linux.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-riscv64-linux.tar.gz) | 6.2 MiB | `native/linux/riscv64` |
+| [wasm-tools-1.264.0-wasm32-wasip1.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-wasm32-wasip1.tar.gz) | 3.7 MiB | `native/unknown` |
+| [wasm-tools-1.264.0-x86_64-linux.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-linux.tar.gz) | 5.8 MiB | `native/linux/x64` |
+| [wasm-tools-1.264.0-x86_64-macos.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-macos.tar.gz) | 5.5 MiB | `native/darwin/x64` |
+| [wasm-tools-1.264.0-x86_64-musl.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-musl.tar.gz) | 6.2 MiB | `native/linux/x64/musl` |
+| [wasm-tools-1.264.0-x86_64-windows.zip](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-windows.zip) | 4.6 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ wasm-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:00:56Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:28:24Z._
