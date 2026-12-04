@@ -14,13 +14,13 @@ x install wasm-tools
 
 ## Code insight
 
-Total: **2,055,222** lines of code across **2662** files in the top 5 languages.
+Total: **2,055,683** lines of code across **2664** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 1,824,363 | 0 | 0 | 785 |
-| Rust | 160,064 | 7,822 | 17,407 | 437 |
-| WebAssembly | 68,668 | 4,880 | 5,322 | 1409 |
+| Json | 1,824,529 | 0 | 0 | 786 |
+| Rust | 160,134 | 7,822 | 17,413 | 437 |
+| WebAssembly | 68,893 | 4,903 | 5,344 | 1410 |
 | Toml | 989 | 115 | 173 | 29 |
 | CHeader | 313 | 204 | 56 | 2 |
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,823 · **Forks**: 366 · **Open issues**: 493 · **Contributors**: 206
+- **Stars**: 1,822 · **Forks**: 366 · **Open issues**: 493 · **Contributors**: 206
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 2200 · **Open PRs**: 18 · **Closed issues**: 382 · **Open issues**: 111 · **Commits**: 3491
+- **Releases**: 130 · **Merged PRs**: 2201 · **Open PRs**: 18 · **Closed issues**: 382 · **Open issues**: 111 · **Commits**: 3492
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 34 | 3 | 3 | 5 | 0 |
-| last60d | 2026-10-03 | 3 | 79 | 5 | 12 | 6 | 0 |
-| 90d | 2026-09-03 | 10 | 174 | 5 | 17 | 7 | 0 |
-| last180d | 2026-06-05 | 18 | 260 | 7 | 23 | 11 | 0 |
-| 360d | 2025-12-07 | 29 | 367 | 7 | 45 | 13 | 0 |
-| last720d | 2024-12-12 | 64 | 708 | 10 | 101 | 35 | 661 |
+| 30d | 2026-11-04 | 1 | 31 | 3 | 2 | 5 | 32 |
+| last60d | 2026-10-05 | 3 | 78 | 5 | 12 | 6 | 73 |
+| 90d | 2026-09-05 | 10 | 175 | 5 | 16 | 7 | 167 |
+| last180d | 2026-06-07 | 18 | 260 | 7 | 23 | 11 | 251 |
+| 360d | 2025-12-09 | 29 | 366 | 7 | 44 | 13 | 359 |
+| last720d | 2024-12-14 | 64 | 709 | 10 | 101 | 35 | 662 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:28:23Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:11:45Z._
