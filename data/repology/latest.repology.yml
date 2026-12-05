@@ -1,45 +1,55 @@
-- repo: homebrew
+- repo: alpine_3_22
+  subrepo: community
   srcname: wasm-tools
+  binname: wasm-tools
   visiblename: wasm-tools
-  version: 1.263.0
-  origversion: null
-  status: newest
-  summary: Low level tooling for WebAssembly in Rust
-- repo: homebrew
-  srcname: wasm-tools
-  visiblename: wasm-tools
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Low level tooling for WebAssembly in Rust
-- repo: kali_rolling
-  subrepo: main
-  srcname: wasm-tools
-  binnames:
-    - librust-wasm-tools-dev
-    - wasm-tools
-  visiblename: wasm-tools
-  version: 1.239.0
-  origversion: 1.239.0+ds-10
+  version: 1.230.0
+  origversion: 1.230.0-r0
   status: outdated
+  summary: CLI for low-level manipulation of WebAssembly modules
   maintainers:
-    - dr@jones.dk
-  categories:
-    - rust
-- repo: debian_unstable
-  subrepo: sid/main
+    - yyp@disroot.org
+  licenses:
+    - LICENSE-MIT
+- repo: alpine_3_22
+  subrepo: community
   srcname: wasm-tools
-  binnames:
-    - librust-wasm-tools-dev
-    - wasm-tools
-  visiblename: wasm-tools
-  version: 1.239.0
-  origversion: 1.239.0+ds-12
+  binname: wasm-tools-doc
+  visiblename: wasm-tools-doc
+  version: 1.230.0
+  origversion: 1.230.0-r0
   status: outdated
+  summary: CLI for low-level manipulation of WebAssembly modules (documentation)
   maintainers:
-    - dr@jones.dk
-  categories:
-    - rust
+    - yyp@disroot.org
+  licenses:
+    - Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: wasm-tools
+  binname: wasm-tools
+  visiblename: wasm-tools
+  version: 1.236.0
+  origversion: 1.236.0-r0
+  status: outdated
+  summary: CLI for low-level manipulation of WebAssembly modules
+  maintainers:
+    - yyp@disroot.org
+  licenses:
+    - LICENSE-MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: wasm-tools
+  binname: wasm-tools-doc
+  visiblename: wasm-tools-doc
+  version: 1.236.0
+  origversion: 1.236.0-r0
+  status: outdated
+  summary: CLI for low-level manipulation of WebAssembly modules (documentation)
+  maintainers:
+    - yyp@disroot.org
+  licenses:
+    - Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: wasm-tools
@@ -53,83 +63,6 @@
     - yyp@disroot.org
   licenses:
     - LICENSE-MIT
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: wasm-tools
-  binnames:
-    - librust-wasm-tools-dev
-    - wasm-tools
-  visiblename: wasm-tools
-  version: 1.239.0
-  origversion: 1.239.0+ds-12
-  status: outdated
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - rust
-- repo: alpine_3_22
-  subrepo: community
-  srcname: wasm-tools
-  binname: wasm-tools
-  visiblename: wasm-tools
-  version: 1.230.0
-  origversion: 1.230.0-r0
-  status: outdated
-  summary: CLI for low-level manipulation of WebAssembly modules
-  maintainers:
-    - yyp@disroot.org
-  licenses:
-    - LICENSE-MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: wasm-tools
-  binname: wasm-tools-doc
-  visiblename: wasm-tools-doc
-  version: 1.230.0
-  origversion: 1.230.0-r0
-  status: outdated
-  summary: CLI for low-level manipulation of WebAssembly modules (documentation)
-  maintainers:
-    - yyp@disroot.org
-  licenses:
-    - Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: wasm-tools
-  binname: wasm-tools
-  visiblename: wasm-tools
-  version: 1.236.0
-  origversion: 1.236.0-r0
-  status: outdated
-  summary: CLI for low-level manipulation of WebAssembly modules
-  maintainers:
-    - yyp@disroot.org
-  licenses:
-    - LICENSE-MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: wasm-tools
-  binname: wasm-tools-doc
-  visiblename: wasm-tools-doc
-  version: 1.236.0
-  origversion: 1.236.0-r0
-  status: outdated
-  summary: CLI for low-level manipulation of WebAssembly modules (documentation)
-  maintainers:
-    - yyp@disroot.org
-  licenses:
-    - Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT
-- repo: nix_stable_25_11
-  srcname: wasm-tools
-  visiblename: wasm-tools
-  version: 1.239.0
-  origversion: null
-  status: outdated
-  summary: Low level tooling for WebAssembly in Rust
-  maintainers:
-    - ereslibre@ereslibre.es
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_24
   subrepo: community
   srcname: wasm-tools
@@ -192,7 +125,7 @@
   visiblename: wasm-tools
   version: 1.263.0
   origversion: 1.263.0-1
-  status: newest
+  status: outdated
   summary: Low level tooling for WebAssembly in Rust
   licenses:
     - Apache-2.0
@@ -216,7 +149,7 @@
   visiblename: wasm-tools
   version: 1.263.0
   origversion: 1.263.0-1
-  status: newest
+  status: outdated
   summary: Low level tooling for WebAssembly in Rust
   licenses:
     - Apache-2.0
@@ -270,11 +203,67 @@
     - dr@jones.dk
   categories:
     - rust
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: wasm-tools
+  binnames:
+    - librust-wasm-tools-dev
+    - wasm-tools
+  visiblename: wasm-tools
+  version: 1.239.0
+  origversion: 1.239.0+ds-12
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - rust
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: wasm-tools
+  binnames:
+    - librust-wasm-tools-dev
+    - wasm-tools
+  visiblename: wasm-tools
+  version: 1.239.0
+  origversion: 1.239.0+ds-12
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - rust
+- repo: homebrew
+  srcname: wasm-tools
+  visiblename: wasm-tools
+  version: 1.264.0
+  origversion: null
+  status: newest
+  summary: Low level tooling for WebAssembly in Rust
+- repo: homebrew
+  srcname: wasm-tools
+  visiblename: wasm-tools
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Low level tooling for WebAssembly in Rust
+- repo: kali_rolling
+  subrepo: main
+  srcname: wasm-tools
+  binnames:
+    - librust-wasm-tools-dev
+    - wasm-tools
+  visiblename: wasm-tools
+  version: 1.239.0
+  origversion: 1.239.0+ds-10
+  status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - rust
 - repo: macports
   srcname: devel/wasm-tools
   binname: wasm-tools
   visiblename: wasm-tools
-  version: 1.263.0
+  version: 1.264.0
   origversion: null
   status: newest
   summary: CLI and Rust libraries for low-level manipulation of WebAssembly modules
@@ -301,8 +290,8 @@
   srcname: wasm-tools
   binname: wasm-tools
   visiblename: wasm-tools
-  version: 1.261.0
-  origversion: 1.261.0-1
+  version: 1.263.0
+  origversion: 1.263.0-1
   status: outdated
   summary: Low level tooling for WebAssembly in Rust
   licenses:
@@ -314,7 +303,7 @@
   visiblename: wasm-tools
   version: 1.263.0
   origversion: 1.263.0-1
-  status: newest
+  status: outdated
   summary: Low level tooling for WebAssembly in Rust
   licenses:
     - Apache-2.0
@@ -322,8 +311,8 @@
   srcname: mingw-w64-wasm-tools
   binname: mingw-w64-clang-x86_64-wasm-tools
   visiblename: mingw-w64-clang-x86_64-wasm-tools
-  version: 1.263.0
-  origversion: 1.263.0-1
+  version: 1.264.0
+  origversion: 1.264.0-1
   status: newest
   summary: Low level tooling for WebAssembly in Rust (mingw-w64)
   licenses:
@@ -332,8 +321,8 @@
   srcname: mingw-w64-wasm-tools
   binname: mingw-w64-clang-aarch64-wasm-tools
   visiblename: mingw-w64-clang-aarch64-wasm-tools
-  version: 1.263.0
-  origversion: 1.263.0-1
+  version: 1.264.0
+  origversion: 1.264.0-1
   status: newest
   summary: Low level tooling for WebAssembly in Rust (mingw-w64)
   licenses:
@@ -342,8 +331,8 @@
   srcname: mingw-w64-wasm-tools
   binname: mingw-w64-ucrt-x86_64-wasm-tools
   visiblename: mingw-w64-ucrt-x86_64-wasm-tools
-  version: 1.263.0
-  origversion: 1.263.0-1
+  version: 1.264.0
+  origversion: 1.264.0-1
   status: newest
   summary: Low level tooling for WebAssembly in Rust (mingw-w64)
   licenses:
@@ -381,10 +370,32 @@
     - ereslibre@ereslibre.es
   licenses:
     - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: wasm-tools
+  visiblename: wasm-tools
+  version: 1.239.0
+  origversion: null
+  status: outdated
+  summary: Low level tooling for WebAssembly in Rust
+  maintainers:
+    - ereslibre@ereslibre.es
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: wasm-tools
   visiblename: wasm-tools
   version: 1.249.0
+  origversion: null
+  status: outdated
+  summary: Low level tooling for WebAssembly in Rust
+  maintainers:
+    - ereslibre@ereslibre.es
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: wasm-tools
+  visiblename: wasm-tools
+  version: 1.263.0
   origversion: null
   status: outdated
   summary: Low level tooling for WebAssembly in Rust
@@ -397,7 +408,7 @@
   visiblename: wasm-tools
   version: 1.263.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Low level tooling for WebAssembly in Rust
   maintainers:
     - ereslibre@ereslibre.es
@@ -409,8 +420,8 @@
   binnames:
     - wasm-tools
   visiblename: wasm-tools
-  version: 1.263.0
-  origversion: 1.263.0-1mamba
+  version: 1.264.0
+  origversion: 1.264.0-1mamba
   status: newest
   summary: CLI tools for interoperating with WebAssembly files
   maintainers:
@@ -419,17 +430,6 @@
     - Apache-2.0
   categories:
     - Development/Tools
-- repo: parabola
-  subrepo: extra
-  srcname: wasm-tools
-  binname: wasm-tools
-  visiblename: wasm-tools
-  version: 1.261.0
-  origversion: 1.261.0-1
-  status: outdated
-  summary: Low level tooling for WebAssembly in Rust
-  licenses:
-    - Apache-2.0
 - repo: raspbian_testing
   subrepo: main
   srcname: wasm-tools
@@ -480,7 +480,7 @@
     - wasm-tools
   visiblename: wasm-tools
   version: 1.239.0
-  origversion: 1.239.0+ds-11
+  origversion: 1.239.0+ds-12
   status: outdated
   maintainers:
     - dr@jones.dk
@@ -491,9 +491,9 @@
   srcname: wasm-tools
   binname: wasm-tools
   visiblename: wasm-tools
-  version: 1.257.0
-  origversion: 1.257.0_1
-  status: outdated
+  version: 1.264.0
+  origversion: 1.264.0_1
+  status: newest
   summary: CLI and Rust libraries for low-level manipulation of WebAssembly modules
   maintainers:
     - duncaen@voidlinux.org
