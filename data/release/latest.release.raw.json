@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6159610,
       "digest": "sha256:1646cc35fb7c740c466595608588ee82e98b09f46b3976c6c79340c942df5bda",
-      "download_count": 343,
+      "download_count": 690,
       "created_at": "2026-12-02T20:31:55Z",
       "updated_at": "2026-12-02T20:31:56Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-linux.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5325808,
       "digest": "sha256:d62e818727b3ee2d7c90835ab8cf6f0c5aea3eb14e02ea883dc8332b8ee6a3f1",
-      "download_count": 474,
+      "download_count": 691,
       "created_at": "2026-12-02T20:31:55Z",
       "updated_at": "2026-12-02T20:31:56Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-macos.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4485733,
       "digest": "sha256:697cd34225c1409a84e9e87b08dcf082950b7d15872d55a95435e52397ec698d",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-02T20:31:55Z",
       "updated_at": "2026-12-02T20:31:55Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-aarch64-windows.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6531308,
       "digest": "sha256:874230027190c26cf18b107f079bd61de4269c1152fbfd48644a9b5a7694f951",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-02T20:31:55Z",
       "updated_at": "2026-12-02T20:31:56Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-riscv64-linux.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3840923,
       "digest": "sha256:0630ca1e849e59ef5bb1d977e83e75029f9cc0748d548521f6668be7db918462",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-02T20:31:56Z",
       "updated_at": "2026-12-02T20:31:56Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-wasm32-wasip1.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6095953,
       "digest": "sha256:cd8f0476b2cf39b5ea938b1617cfd26b288323049ba623db111b49da718fd4a1",
-      "download_count": 8149,
+      "download_count": 14631,
       "created_at": "2026-12-02T20:31:56Z",
       "updated_at": "2026-12-02T20:31:57Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-linux.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5773261,
       "digest": "sha256:e020bcf6662325d98a3d95ada4650e8195aad2e466458b08d967b75ca02e8192",
-      "download_count": 81,
+      "download_count": 142,
       "created_at": "2026-12-02T20:31:56Z",
       "updated_at": "2026-12-02T20:31:57Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-macos.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6475907,
       "digest": "sha256:91fd5f0ed2cde8a8b180fb5dffffee6f0b058f7169bbaac4042c63dfbda21d86",
-      "download_count": 16,
+      "download_count": 23,
       "created_at": "2026-12-02T20:31:56Z",
       "updated_at": "2026-12-02T20:31:57Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4824658,
       "digest": "sha256:6426c58f28d0b835967e68a82f3b0d34e73371b5095df0c58d4b374731fc2d45",
-      "download_count": 766,
+      "download_count": 1162,
       "created_at": "2026-12-02T20:31:56Z",
       "updated_at": "2026-12-02T20:31:57Z",
       "browser_download_url": "https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-windows.zip"
