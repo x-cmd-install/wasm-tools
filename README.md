@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 2207 · **Open PRs**: 18 · **Closed issues**: 382 · **Open issues**: 111 · **Commits**: 3498
+- **Releases**: 130 · **Merged PRs**: 2207 · **Open PRs**: 19 · **Closed issues**: 382 · **Open issues**: 111 · **Commits**: 3498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 32 | 3 | 2 | 5 | 33 |
-| last60d | 2026-10-12 | 3 | 68 | 5 | 9 | 6 | 67 |
-| 90d | 2026-09-12 | 9 | 166 | 5 | 15 | 7 | 163 |
-| last180d | 2026-06-14 | 17 | 262 | 7 | 23 | 11 | 253 |
-| 360d | 2025-12-16 | 29 | 370 | 7 | 43 | 13 | 363 |
-| last720d | 2024-12-21 | 63 | 706 | 10 | 100 | 35 | 660 |
+| 30d | 2026-11-12 | 1 | 29 | 4 | 2 | 4 | 33 |
+| last60d | 2026-10-13 | 3 | 66 | 6 | 9 | 6 | 67 |
+| 90d | 2026-09-13 | 9 | 166 | 6 | 15 | 7 | 163 |
+| last180d | 2026-06-15 | 17 | 262 | 8 | 23 | 11 | 253 |
+| 360d | 2025-12-17 | 29 | 370 | 8 | 42 | 12 | 363 |
+| last720d | 2024-12-22 | 63 | 706 | 11 | 100 | 35 | 660 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:23:34Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:19:11Z._
