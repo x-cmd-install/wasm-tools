@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,829 · **Forks**: 370 · **Open issues**: 493 · **Contributors**: 207
+- **Stars**: 1,830 · **Forks**: 371 · **Open issues**: 493 · **Contributors**: 207
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 29 | 4 | 2 | 4 | 33 |
-| last60d | 2026-10-13 | 3 | 66 | 6 | 9 | 6 | 67 |
-| 90d | 2026-09-13 | 9 | 166 | 6 | 15 | 7 | 163 |
-| last180d | 2026-06-15 | 17 | 262 | 8 | 23 | 11 | 253 |
-| 360d | 2025-12-17 | 29 | 370 | 8 | 42 | 12 | 363 |
-| last720d | 2024-12-22 | 63 | 706 | 11 | 100 | 35 | 660 |
+| 30d | 2026-11-13 | 1 | 26 | 4 | 1 | 3 | 15 |
+| last60d | 2026-10-14 | 2 | 66 | 6 | 9 | 6 | 63 |
+| 90d | 2026-09-14 | 9 | 162 | 6 | 14 | 7 | 148 |
+| last180d | 2026-06-16 | 17 | 262 | 8 | 23 | 11 | 252 |
+| 360d | 2025-12-18 | 29 | 369 | 8 | 42 | 12 | 358 |
+| last720d | 2024-12-23 | 63 | 705 | 11 | 100 | 35 | 660 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:19:11Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:21:42Z._
