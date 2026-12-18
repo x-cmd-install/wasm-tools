@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.264.0` (2026-12-02)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 1,831 · **Forks**: 372 · **Open issues**: 493 · **Contributors**: 207
+- **Stars**: 1,831 · **Forks**: 374 · **Open issues**: 493 · **Contributors**: 207
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 2208 · **Open PRs**: 21 · **Closed issues**: 383 · **Open issues**: 110 · **Commits**: 3499
+- **Releases**: 130 · **Merged PRs**: 2210 · **Open PRs**: 21 · **Closed issues**: 383 · **Open issues**: 110 · **Commits**: 3501
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 18 | 6 | 0 | 2 | 16 |
-| last60d | 2026-10-18 | 2 | 63 | 8 | 8 | 6 | 64 |
-| 90d | 2026-09-18 | 9 | 155 | 8 | 13 | 7 | 149 |
-| last180d | 2026-06-20 | 17 | 262 | 10 | 23 | 10 | 253 |
-| 360d | 2025-12-22 | 29 | 368 | 10 | 42 | 12 | 359 |
-| last720d | 2024-12-27 | 63 | 705 | 13 | 101 | 34 | 660 |
+| 30d | 2026-11-18 | 1 | 15 | 6 | 0 | 1 | 18 |
+| last60d | 2026-10-19 | 2 | 61 | 8 | 6 | 6 | 66 |
+| 90d | 2026-09-19 | 9 | 157 | 8 | 13 | 7 | 151 |
+| last180d | 2026-06-21 | 17 | 264 | 10 | 23 | 10 | 255 |
+| 360d | 2025-12-23 | 29 | 370 | 10 | 42 | 12 | 361 |
+| last720d | 2024-12-28 | 63 | 707 | 13 | 101 | 34 | 662 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:20:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:31:19Z._
