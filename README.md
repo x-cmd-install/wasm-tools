@@ -14,13 +14,13 @@ x install wasm-tools
 
 ## Code insight
 
-Total: **2,057,349** lines of code across **2664** files in the top 5 languages.
+Total: **2,054,720** lines of code across **2632** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 1,826,161 | 0 | 0 | 786 |
-| Rust | 160,148 | 7,822 | 17,414 | 437 |
-| WebAssembly | 68,913 | 4,905 | 5,348 | 1410 |
+| Json | 1,825,310 | 0 | 0 | 771 |
+| Rust | 159,505 | 7,822 | 17,355 | 437 |
+| WebAssembly | 67,778 | 4,840 | 5,101 | 1393 |
 | Toml | 989 | 115 | 173 | 29 |
 | CHeader | 313 | 204 | 56 | 2 |
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.264.0` (2026-12-02)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 10
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 2210 · **Open PRs**: 21 · **Closed issues**: 383 · **Open issues**: 110 · **Commits**: 3501
+- **Releases**: 130 · **Merged PRs**: 2211 · **Open PRs**: 21 · **Closed issues**: 383 · **Open issues**: 110 · **Commits**: 3502
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 15 | 6 | 0 | 1 | 18 |
-| last60d | 2026-10-19 | 2 | 61 | 8 | 6 | 6 | 66 |
-| 90d | 2026-09-19 | 9 | 157 | 8 | 13 | 7 | 151 |
-| last180d | 2026-06-21 | 17 | 264 | 10 | 23 | 10 | 255 |
-| 360d | 2025-12-23 | 29 | 370 | 10 | 42 | 12 | 361 |
-| last720d | 2024-12-28 | 63 | 707 | 13 | 101 | 34 | 662 |
+| 30d | 2026-11-19 | 1 | 15 | 5 | 0 | 0 | 19 |
+| last60d | 2026-10-20 | 2 | 61 | 8 | 5 | 6 | 67 |
+| 90d | 2026-09-20 | 9 | 158 | 8 | 13 | 7 | 152 |
+| last180d | 2026-06-22 | 17 | 265 | 10 | 23 | 10 | 256 |
+| 360d | 2025-12-24 | 29 | 371 | 10 | 41 | 12 | 362 |
+| last720d | 2024-12-29 | 63 | 708 | 13 | 101 | 34 | 663 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:31:19Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:22:14Z._
