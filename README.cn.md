@@ -47,7 +47,7 @@ x install wasm-tools
 
 ## 流行度
 
-- **Star**: 1,833 · **Fork**: 374 · **开放 issue**: 493 · **贡献者**: 207
+- **Star**: 1,834 · **Fork**: 370 · **开放 issue**: 493 · **贡献者**: 207
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install wasm-tools
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 13 | 5 | 0 | 0 | 15 |
-| last60d | 2026-10-22 | 2 | 58 | 7 | 5 | 6 | 52 |
-| 90d | 2026-09-22 | 9 | 158 | 8 | 12 | 7 | 142 |
-| last180d | 2026-06-24 | 17 | 264 | 10 | 23 | 10 | 252 |
-| 360d | 2025-12-26 | 29 | 371 | 10 | 41 | 12 | 362 |
-| last720d | 2024-12-31 | 63 | 708 | 13 | 101 | 34 | 662 |
+| 30d | 2026-11-22 | 1 | 13 | 5 | 0 | 0 | 15 |
+| last60d | 2026-10-23 | 2 | 52 | 6 | 3 | 5 | 52 |
+| 90d | 2026-09-23 | 9 | 156 | 8 | 12 | 7 | 142 |
+| last180d | 2026-06-25 | 17 | 264 | 10 | 22 | 10 | 252 |
+| 360d | 2025-12-27 | 29 | 371 | 10 | 41 | 12 | 362 |
+| last720d | 2025-01-01 | 63 | 708 | 13 | 101 | 34 | 662 |
 
 ## Release 资产
 
@@ -79,20 +79,6 @@ x install wasm-tools
 | [wasm-tools-1.264.0-x86_64-musl.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-musl.tar.gz) | 6.2 MiB | `native/linux/x64/musl` |
 | [wasm-tools-1.264.0-x86_64-windows.zip](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-windows.zip) | 4.6 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/wasm-tools) 上共有 **43** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**33** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.239.0` | ⚠️ outdated |
-| Debian 14 | `1.239.0` | ⚠️ outdated |
-| Arch | `1.263.0` | ⚠️ outdated |
-| Homebrew | `1.264.0` | ✅ latest |
-| Nix unstable | `1.264.0` | ✅ latest |
-| Void | `1.264.0` | ✅ latest |
-| Alpine edge | `1.261.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 wasm-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `wasm-tools` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +88,4 @@ wasm-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:48:34Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:52:56Z._

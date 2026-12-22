@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,833 · **Forks**: 374 · **Open issues**: 493 · **Contributors**: 207
+- **Stars**: 1,834 · **Forks**: 370 · **Open issues**: 493 · **Contributors**: 207
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 13 | 5 | 0 | 0 | 15 |
-| last60d | 2026-10-22 | 2 | 58 | 7 | 5 | 6 | 52 |
-| 90d | 2026-09-22 | 9 | 158 | 8 | 12 | 7 | 142 |
-| last180d | 2026-06-24 | 17 | 264 | 10 | 23 | 10 | 252 |
-| 360d | 2025-12-26 | 29 | 371 | 10 | 41 | 12 | 362 |
-| last720d | 2024-12-31 | 63 | 708 | 13 | 101 | 34 | 662 |
+| 30d | 2026-11-22 | 1 | 13 | 5 | 0 | 0 | 15 |
+| last60d | 2026-10-23 | 2 | 52 | 6 | 3 | 5 | 52 |
+| 90d | 2026-09-23 | 9 | 156 | 8 | 12 | 7 | 142 |
+| last180d | 2026-06-25 | 17 | 264 | 10 | 22 | 10 | 252 |
+| 360d | 2025-12-27 | 29 | 371 | 10 | 41 | 12 | 362 |
+| last720d | 2025-01-01 | 63 | 708 | 13 | 101 | 34 | 662 |
 
 ## Release assets
 
@@ -79,20 +79,6 @@ Lowest-scoring checks:
 | [wasm-tools-1.264.0-x86_64-musl.tar.gz](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-musl.tar.gz) | 6.2 MiB | `native/linux/x64/musl` |
 | [wasm-tools-1.264.0-x86_64-windows.zip](https://github.com/bytecodealliance/wasm-tools/releases/download/v1.264.0/wasm-tools-1.264.0-x86_64-windows.zip) | 4.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **43** distros on [repology.org](https://repology.org/project/wasm-tools). **8** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.239.0` | ⚠️ outdated |
-| Debian 14 | `1.239.0` | ⚠️ outdated |
-| Arch | `1.263.0` | ⚠️ outdated |
-| Homebrew | `1.264.0` | ✅ latest |
-| Nix unstable | `1.264.0` | ✅ latest |
-| Void | `1.264.0` | ✅ latest |
-| Alpine edge | `1.261.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasm-tools` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +88,4 @@ Install metadata for wasm-tools lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:48:34Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:52:55Z._
